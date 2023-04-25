@@ -47,7 +47,6 @@ We have regular show and tells where we share our learnings and progress. If you
 
 ## Who's working on the project?
 
-Add deets
-
+![Screenshot 2023-04-25 at 10 12 37](https://user-images.githubusercontent.com/131653116/234237885-4ac3dddd-fd92-4157-8671-c05d1f43ea5b.png)
 
 
