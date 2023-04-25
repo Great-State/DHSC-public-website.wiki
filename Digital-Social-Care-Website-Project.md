@@ -19,6 +19,9 @@ Size and diversity of social care sector: 17,900 separate organisations (in 2021
 
 We've completed our Discovery and Alpha phases and we're now in beta phase. You can find out more about the phases by checking out the [Service Manual](https://www.gov.uk/service-manual/agile-delivery).
 
+![Screenshot 2023-04-25 at 10 41 39](https://user-images.githubusercontent.com/131653116/234238472-925c01f8-8f69-437d-a65e-7879b341d311.png)
+
+
 ## Who are our users?
 
 Our primary users are people working in care provider organisations (in particular, digital decision makers and managers).
