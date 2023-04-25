@@ -4,6 +4,21 @@ We (NHS TD, DHSC and TPXImpact our partners) are working to rebuild the website 
 
 The sector has a huge range of needs, and varying levels of digital maturity - we’re taking a user-centred approach to make sure what we’re building is as useful as it can be.
 
+## What problems are we trying to solve?
+
+* Varying levels of digital maturity across the adult social care sector
+* Targeted support needed in some areas (cyber security, transitioning to digital social care records)
+* Lack of care provider confidence investing in and using new technologies to support care
+* Difficulty engaging with social care digital leaders
+Size and diversity of social care sector: 17,900 separate organisations (in 2021/22)
+
+
 ## Where are we up to?
 
 We've completed our Discovery and Alpha phases and we're now in beta phase. You can find out more about the phases by checking out the [Service Manual](https://www.gov.uk/service-manual/agile-delivery).
+
+Who are our users?
+
+Our primary users are people working in care provider organisations (in particular, digital decision makers and managers).
+We also have secondary users including local authority commissioning teams,ICS / CQC representatives and tech suppliers. 
+
