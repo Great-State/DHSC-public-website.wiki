@@ -1,3 +1,5 @@
+## What is the Digital Social Care service?
+
 Digital Social Care is a dedicated service to provide advice and support to, and engage with, the adult social care sector on technology and data protection.
 
 We (NHS TD, DHSC and TPXImpact our partners) are working to rebuild the website https://www.digitalsocialcare.co.uk/ to make sure it’s fit for an ambitious future purpose.
