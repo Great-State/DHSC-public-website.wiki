@@ -42,5 +42,7 @@ Stay involved: We have regular show and tells where we share our learnings and p
 
 ## Who's working on the project?
 
+Add deets
+
 
 
