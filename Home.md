@@ -17,8 +17,30 @@ Size and diversity of social care sector: 17,900 separate organisations (in 2021
 
 We've completed our Discovery and Alpha phases and we're now in beta phase. You can find out more about the phases by checking out the [Service Manual](https://www.gov.uk/service-manual/agile-delivery).
 
-Who are our users?
+## Who are our users?
 
 Our primary users are people working in care provider organisations (in particular, digital decision makers and managers).
 We also have secondary users including local authority commissioning teams,ICS / CQC representatives and tech suppliers. 
+
+## Find out more:
+
+* Discovery final report
+* Alpha final report
+* Beta show and tells
+* * January 2023
+* * February 2023
+* * March 2023
+* * April 2023
+
+## How can I get involved?
+
+Research: If you are a care provider and would like to help us by taking in part in research and testing, please complete the form here
+
+Questions: If you have questions about the work, we'd love to chat. Please email conor.moody@tpximpact.com and we'll arrange a chat with you.
+
+Stay involved: We have regular show and tells where we share our learnings and progress. If you'd like to come along just let Conor know. conor.moody@tpximplact.com
+
+## Who's working on the project?
+
+
 
