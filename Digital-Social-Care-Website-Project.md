@@ -31,10 +31,12 @@ We also have secondary users including local authority commissioning teams,ICS /
 
 * Discovery final report
 * Alpha final report
+* Beta research findings (May) [https://docs.google.com/presentation/d/1msyiAdiTRlsErVG_LGoiTkk8EQm2vA42nMcw24zWQC0/edit#slide=id.g218d0ee28bd_0_0]
 * Beta show and tells
 * * [Feb 2023](https://drive.google.com/file/d/1vuZYGgcOYDorrTHqfkptPBw4iXf1H42s/view?usp=sharing) 
-* * March 2023
-* * April 2023
+* * [April 2023](https://docs.google.com/presentation/d/1ED8-t6YmUbQCLBPPuHR1-QlIOW0YtLtW/edit#slide=id.p6)
+* * [May 2023](https://docs.google.com/presentation/d/1R1KEfDH3C1fAmKAptTQR-WGTnNsUmczN/edit#slide=id.p6)
+
 
 ## How can I get involved?
 
