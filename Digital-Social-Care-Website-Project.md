@@ -29,9 +29,9 @@ We also have secondary users including local authority commissioning teams,ICS /
 
 ## Find out more:
 
-* Discovery final report
-* Alpha final report
-* Beta research findings (May) [https://docs.google.com/presentation/d/1msyiAdiTRlsErVG_LGoiTkk8EQm2vA42nMcw24zWQC0/edit#slide=id.g218d0ee28bd_0_0]
+* [Discovery final report (Sept 22)](https://docs.google.com/presentation/d/16OLE4pjAjPbXJ0R67GTkXetN4qskqDTZoAlD1k60hbM/edit#slide=id.g13960ea7f4f_0_478)
+* [Alpha Final report (Feb 23)](https://docs.google.com/presentation/d/10lNF9fGLtaJ_YU5yiKSUNLqIUhl6a0pP/edit#slide=id.p6)
+* [Beta research findings (May)]([https://docs.google.com/presentation/d/1msyiAdiTRlsErVG_LGoiTkk8EQm2vA42nMcw24zWQC0/edit#slide=id.g218d0ee28bd_0_0])
 * Beta show and tells
 * * [Feb 2023](https://drive.google.com/file/d/1vuZYGgcOYDorrTHqfkptPBw4iXf1H42s/view?usp=sharing) 
 * * [April 2023](https://docs.google.com/presentation/d/1ED8-t6YmUbQCLBPPuHR1-QlIOW0YtLtW/edit#slide=id.p6)
