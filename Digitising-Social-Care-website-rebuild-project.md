@@ -35,10 +35,10 @@ We also have secondary users including local authority commissioning teams, ICS 
 ** [Alpha Final report (Feb 23)](https://docs.google.com/presentation/d/10lNF9fGLtaJ_YU5yiKSUNLqIUhl6a0pP/edit#slide=id.p6)
 
 * Beta research
-** [Beta research findings Round 1 (March)](https://docs.google.com/presentation/d/1nhEs36fgUohrAwXAEWCitymvPJesy_MVISITvu_sICw/edit?usp=sharing)
-** [Beta research findings Round 2 (April)](https://docs.google.com/presentation/d/10-nG6fUJVCNocno6KgIWmQ97mG9O38pewcqjMRS9q4U/edit?usp=sharing)
-** [Beta research findings Round 4 (May)](https://docs.google.com/presentation/d/1msyiAdiTRlsErVG_LGoiTkk8EQm2vA42nMcw24zWQC0/edit#slide=id.g218d0ee28bd_0_0)
-** [Summary of Beta research into branding](https://docs.google.com/presentation/d/1TkiymOOJtQ0ggoHWMcuGAtCsEgJ4fd339gnUOVxSYTE/edit#slide=id.g24e208d578e_0_0)
+> * [Beta research findings Round 1 (March)](https://docs.google.com/presentation/d/1nhEs36fgUohrAwXAEWCitymvPJesy_MVISITvu_sICw/edit?usp=sharing)
+> * [Beta research findings Round 2 (April)](https://docs.google.com/presentation/d/10-nG6fUJVCNocno6KgIWmQ97mG9O38pewcqjMRS9q4U/edit?usp=sharing)
+> ** [Beta research findings Round 4 (May)](https://docs.google.com/presentation/d/1msyiAdiTRlsErVG_LGoiTkk8EQm2vA42nMcw24zWQC0/edit#slide=id.g218d0ee28bd_0_0)
+> ** [Summary of Beta research into branding](https://docs.google.com/presentation/d/1TkiymOOJtQ0ggoHWMcuGAtCsEgJ4fd339gnUOVxSYTE/edit#slide=id.g24e208d578e_0_0)
 
 * Beta show and tells
 * * [Feb 2023](https://drive.google.com/file/d/1vuZYGgcOYDorrTHqfkptPBw4iXf1H42s/view?usp=sharing) 
