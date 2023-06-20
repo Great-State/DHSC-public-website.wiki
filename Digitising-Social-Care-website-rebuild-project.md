@@ -48,10 +48,5 @@ If you are a care provider and would like to help us by taking in part in resear
 If you have questions about the work, we'd love to chat. Please email conor.moody@tpximpact.com and we'll arrange a chat with you.
 
 ### Stay involved:
-We have regular show and tells where we share our learnings and progress. If you'd like to come along just let Conor know. conor.moody@tpximplact.com
-
-## Who's working on the project?
-
-![Screenshot 2023-04-25 at 10 12 37](https://user-images.githubusercontent.com/131653116/234237885-4ac3dddd-fd92-4157-8671-c05d1f43ea5b.png)
-
+We have regular show and tells where we share our learnings and progress. If you'd like to come along just let Conor know. conor.moody@tpximpact.com
 
